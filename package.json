@@ -1,0 +1,18 @@
+{
+  "name": "baixada-backend",
+  "version": "1.0.0",
+  "description": "Backend do site Baixada",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Seu Nome",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "mysql2": "^3.15.2"
+  },
+  "keywords": []
+}
